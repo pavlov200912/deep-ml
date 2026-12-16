@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:56:49.063Z",
+  "generated_at": "2026-12-16T14:19:08.703Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -91,6 +91,19 @@
       "last_pushed_at": "2026-12-16T13:56:48.324Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-12-16T14:19:07.807Z",
+      "last_pushed_at": "2026-12-16T14:19:07.807Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
