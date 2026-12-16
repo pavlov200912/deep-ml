@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:56:18.861Z",
+  "generated_at": "2026-12-16T15:10:20.157Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -198,6 +198,17 @@
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-12-16T14:56:18.239Z",
       "last_pushed_at": "2026-12-16T14:56:18.239Z"
+    },
+    "math:410": {
+      "kind": "math",
+      "id": "410",
+      "title": "Woodbury, Sherman-Morrison and the Matrix Determinant Lemma",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/410",
+      "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
+      "first_solved_at": "2026-12-16T15:10:18.807Z",
+      "last_pushed_at": "2026-12-16T15:10:18.807Z"
     }
   }
 }
