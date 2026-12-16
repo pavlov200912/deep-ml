@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:22:11.715Z",
+  "generated_at": "2026-12-16T16:22:27.648Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -245,7 +245,7 @@
       "url": "https://www.deep-ml.com/problems/1774",
       "path": "problems/1774-woodbury-sherman-morrison-and-the-determinant-lemma",
       "first_solved_at": "2026-12-16T16:22:11.027Z",
-      "last_pushed_at": "2026-12-16T16:22:11.027Z",
+      "last_pushed_at": "2026-12-16T16:22:27.041Z",
       "language": "python",
       "lines": 27
     }

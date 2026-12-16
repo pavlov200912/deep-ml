@@ -10,16 +10,16 @@ def woodbury_solve(sigma_diag, X, B):
 
 
 def sherman_morrison(A_inv, u, v):
-    Au = A_inv @ u            # A⁻¹u,  (n,)  O(n²)
-    vA = v @ A_inv            # vᵀA⁻¹, (n,)  O(n²)
+    Au = A_inv @ u            
+    vA = v @ A_inv            
     s = 1 + v @ Au
     if s == 0:
         raise ValueError
-    return A_inv - np.outer(Au, vA) / s     # O(n²)
+    return A_inv - np.outer(Au, vA) / s     
 
 def logdet_rank_one_update(logdet_A, A_inv, u, v):
-    Au = A_inv @ u            # A⁻¹u,  (n,)  O(n²)
-    vA = v @ A_inv            # vᵀA⁻¹, (n,)  O(n²)
+    Au = A_inv @ u            
+    vA = v @ A_inv            
     s = 1 + v @ Au
     if s <= 0:
         raise ValueError
