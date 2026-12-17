@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:22:27.648Z",
+  "generated_at": "2026-12-17T10:57:01.228Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -248,6 +248,17 @@
       "last_pushed_at": "2026-12-16T16:22:27.041Z",
       "language": "python",
       "lines": 27
+    },
+    "math:13": {
+      "kind": "math",
+      "id": "13",
+      "title": "Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/13",
+      "path": "math/0013-solving-linear-systems",
+      "first_solved_at": "2026-12-17T10:57:00.594Z",
+      "last_pushed_at": "2026-12-17T10:57:00.594Z"
     }
   }
 }
