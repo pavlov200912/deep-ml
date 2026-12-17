@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:17:03.811Z",
+  "generated_at": "2026-12-17T12:27:19.463Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -285,6 +285,19 @@
       "last_pushed_at": "2026-12-17T12:17:03.192Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-17T12:27:18.739Z",
+      "last_pushed_at": "2026-12-17T12:27:18.739Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
