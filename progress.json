@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:04:42.184Z",
+  "generated_at": "2026-12-28T14:05:31.627Z",
   "items": {
     "intuition:as-the-crow-flies": {
       "kind": "intuition",
@@ -433,6 +433,19 @@
       "last_pushed_at": "2026-12-28T14:04:41.334Z",
       "language": "python",
       "lines": 33
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-28T14:05:30.938Z",
+      "last_pushed_at": "2026-12-28T14:05:30.938Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
